@@ -18,6 +18,12 @@
         "load": "static/remoteEntry.5cbb9d2323598fbda535.js",
         "name": "jupyterlab_pygments",
         "style": "./style"
+      },
+      {
+        "extension": "./extension",
+        "load": "static/remoteEntry.7b2434a26acc570a.js",
+        "name": "jupyterlite-html-exporter",
+        "style": "./style"
       }
     ],
     "fileTypes": {
