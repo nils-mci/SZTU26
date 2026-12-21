@@ -28,7 +28,8 @@ jobs:
             jupyterlite-webr \
             jupyter-server \
             jupyterlab_server \
-            libarchive-c
+            libarchive-c \
+            jupyterlite-html-exporter
 
       - name: Build site
         run: |
